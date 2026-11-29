@@ -1,0 +1,8 @@
+{
+  "name": "ANYER]",
+  "description": "Tienda online moderna de bazar y miscelánea: hogar, tecnología, accesorios y variedades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
